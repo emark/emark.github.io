@@ -9,6 +9,11 @@
     "x": 5,
     "y": 9
   },
+  "yc-devsecops": {
+    "name": "DevSecOps in cloud CI/CD",
+    "x": 3,
+    "y": 46
+  },
   "yc-ml-prompting": {
     "name": "ML Prompting",
     "x": 4,
